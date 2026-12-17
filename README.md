@@ -2,8 +2,7 @@
 
 **AI ლექტორი და AI ინჟინერი** · AI აგენტები, ავტომატიზაცია და ოპტიმიზაცია
 
-ვასწავლი ხელოვნურ ინტელექტს [Skillwill](https://skillwill.edu.ge/)-ში და ვმუშაობ AI აგენტებზე, სამუშაო პროცესების ავტომატიზაციასა და ოპტიმიზაციაზე. აქ ქვეყნდება ჩემი პრაქტიკული დავალებები სტუდენტებისთვის: ყველა სრულდება ბრაუზერში და ბოლოს PDF-ით ბარდება.
-
+ვასწავლი ხელოვნურ ინტელექტს [Skillwill](https://skillwill.edu.ge/)-ში და ვმუშაობ AI აგენტებზე, სამუშაო პროცესების ავტომატიზაციასა და ოპტიმიზაციაზე. 
 **AI Lecturer & AI Engineer** from Georgia. I teach artificial intelligence and prompt engineering at Skillwill and work on AI agents, AI automation and workflow optimization.
 
 ### 🔗 ბმულები · Links
