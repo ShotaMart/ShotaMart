@@ -16,4 +16,4 @@
 
 `AI სწავლება` · `AI აგენტები` · `AI ავტომატიზაცია` · `ოპტიმიზაცია` · `Prompt ინჟინერია` · `LLM`
 
-<sub>სახელი ასევე იწერება: Shota Martkoplishvili, Shota Martqoplishvili, Shota Martkophlishvili.</sub>
+<sub>სახელი ასევე იწერება: Shota Martkoplishvili, Shota Martqoplishvili, Shota Martkophlishvili, Shota Martyoplishvili.</sub>
